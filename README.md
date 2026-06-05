@@ -1,5 +1,7 @@
 Projeto final POO - Catraca Virtual
 
+Nomes: Gian Zordan e Laura Patrício
+
 🆘 Algumas ajudas solicitadas para IA: Modelo utilizado: GPT-5.3
 
 Para indicar o horário que o funcionário entrou, não encontrei uma forma de indicar um horário plausível, sem número aleatórios, então, solicitando ao chat, ele me indicou o uso do LocalDateTime.now, onde consigo usar o horário atual para registrar o ponto.
