@@ -1,6 +1,6 @@
 Projeto final POO - Catraca Virtual
 
-Nomes: Gian Zordan e Laura Patrício
+Nomes: Gian Zordan (GEC) e Laura Patrício (GEP)
 
 🆘 Algumas ajudas solicitadas para IA: Modelo utilizado: GPT-5.3
 
